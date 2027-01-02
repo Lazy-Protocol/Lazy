@@ -1,10 +1,10 @@
 {
-  "publishedAt": "2026-12-27T22:12:54.206Z",
+  "publishedAt": "2027-01-02T14:18:36.586Z",
   "valuationScope": "excludes-derive-rysk-mm",
   "vault": {
     "address": "0xd53B68fB4eb907c3c1E348CD7d7bEDE34f763805",
     "usdcBalance": 0,
-    "balanceBlock": 26724571,
+    "balanceBlock": 26765092,
     "sharePrice": 1.074744,
     "totalShares": 850195.2459713372,
     "totalAssets": 913742.341231,
@@ -15,89 +15,89 @@
     "withdrawn": 1129097.796624
   },
   "nav": {
-    "total": 917851.8748709192,
+    "total": 918600.9378077271,
     "breakdown": [
       {
         "label": "LIT (hedged)",
-        "value": 289579.2026801614
+        "value": 289217.3025753615
       },
       {
         "label": "HYPE incl. HyperLend",
-        "value": 6443.2936287870825
+        "value": 6430.6416822534675
       },
       {
         "label": "Lighter (collateral)",
-        "value": 2130.070219
+        "value": 2757.914075
       },
       {
         "label": "Lighter operator",
-        "value": 238.06025499999998
+        "value": 269.675658
       },
       {
         "label": "USDC (idle)",
-        "value": -171040.65820980002
+        "value": -170621.9369808
       },
       {
         "label": "ETH exposure",
-        "value": 790501.9048030056
+        "value": 790547.3393979472
       }
     ]
   },
   "exposures": {
     "hype": {
-      "totalHoldings": 72.48764059959515,
+      "totalHoldings": 72.48764093855434,
       "kinetiqQueueHype": 0,
       "totalShort": 67.86,
-      "netExposure": 4.6276405995951535,
-      "currentPrice": 70.1925,
-      "totalValue": 6443.2936287870825
+      "netExposure": 4.627640938554336,
+      "currentPrice": 67.4585,
+      "totalValue": 6430.6416822534675
     },
     "lit": {
-      "totalHoldings": 72379.54451930008,
+      "totalHoldings": 72439.05411077314,
       "totalShort": 70795.03,
-      "netExposure": 1584.514519300079,
-      "currentPrice": 2.65265,
-      "totalValue": 289579.2026801614
+      "netExposure": 1644.0241107731417,
+      "currentPrice": 2.3365,
+      "totalValue": 289217.3025753615
     },
     "eth": {
-      "spot": 403.20788146881017,
-      "netExposure": 0.9506814688101599,
-      "currentPrice": 1591.15,
-      "totalValue": 790501.9048030056
+      "spot": 403.28998521462154,
+      "netExposure": 1.0327852146215264,
+      "currentPrice": 1508.65,
+      "totalValue": 790547.3393979472
     },
     "btc": {
       "netExposure": 3e-8,
-      "currentPrice": 49825.5,
-      "totalValue": 0.001494765
+      "currentPrice": 46665.5,
+      "totalValue": 0.001399965
     }
   },
   "venues": {
     "lighter": {
-      "collateral": 2130.070219,
-      "unrealizedPnl": 252775.993192,
+      "collateral": 2757.914075,
+      "unrealizedPnl": 301416.32426200004,
       "positionCount": 2
     },
     "lighterOperator": {
-      "equity": 238.06025499999998,
-      "unrealizedPnl": -86.64,
+      "equity": 269.675658,
+      "unrealizedPnl": -55.38,
       "positionCount": 1
     },
     "hyperliquid": {
-      "equity": 19331.605245,
-      "collateral": 24173.384093,
-      "unrealizedPnl": -4841.778848,
-      "unifiedCash": 40275.7214992,
-      "cashNeutralPerpPnl": -4841.778848,
+      "equity": 26133.00565,
+      "collateral": 24270.583118,
+      "unrealizedPnl": 1862.422532,
+      "unifiedCash": 40372.9205242,
+      "cashNeutralPerpPnl": 1862.422532,
       "nonCashNeutralPerpPnl": 0,
       "positionCount": 2
     },
     "hyperLend": {
-      "totalCollateralUsd": 0.02666478,
+      "totalCollateralUsd": 0.02534397,
       "totalDebtUsd": 0,
-      "netValueUsd": 0.02666478,
+      "netValueUsd": 0.02534397,
       "supplies": {
         "BTC": 3e-8,
-        "ETH": 0.000015903621572811
+        "ETH": 0.000015929595387062
       },
       "debts": {},
       "stableSupplyUsd": 0,
@@ -108,9 +108,9 @@
     },
     "aaveV4": {
       "spoke": "0x94e7A5dCbE816e498b89aB752661904E2F56c485",
-      "blockNumber": 26724571,
+      "blockNumber": 26765092,
       "supplies": {
-        "ETH": 403.1829953086328,
+        "ETH": 403.2650990284704,
         "BTC": 0,
         "USDC": 0,
         "USDT": 0
@@ -118,26 +118,26 @@
       "debts": {
         "ETH": 0,
         "BTC": 0,
-        "USDC": 225097.363569,
+        "USDC": 225270.97029,
         "USDT": 0
       },
-      "netEth": 403.1829953086328,
+      "netEth": 403.2650990284704,
       "netBtc": 0,
-      "netStables": -225097.363569
+      "netStables": -225270.97029
     },
     "pendle": {
       "positionCount": 0
     }
   },
   "optionBook": {
-    "currentMtm": 4109.533639919129,
-    "intrinsicOnlyGap": 4109.533639919129,
+    "currentMtm": 4858.596576727112,
+    "intrinsicOnlyGap": 4858.596576727112,
     "optionExtrinsicNet": 0,
     "deriveShortMtmCost": 0,
     "deriveShortIntrinsicCost": 0,
     "ryskLongMark": 0,
     "ryskLongIntrinsic": 0,
-    "upperBoundIfAllOtm": 4109.533639919129,
+    "upperBoundIfAllOtm": 4858.596576727112,
     "deriveShortCount": 0,
     "deriveLongCount": 0,
     "ryskUnmatchedLegs": 0,
